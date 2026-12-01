@@ -335,6 +335,7 @@ jobs:
             "test_cpp_rpc"
             "test_aoti_abi_check"
             "vec_test_all_types_DEFAULT"
+            "test_profiler_collection"
           )
 
           trap 'rm -f "$TMP_OUTPUT"' EXIT
